@@ -8,7 +8,7 @@ class Cashier {
         this.n = n;
         this.discount = discount;
         this.customerCount = 0;
-        map = new HashMap();
+        map = new HashMap<>();
         for(int i=0;i<products.length;i++){
             map.put(products[i],prices[i]);
         }
